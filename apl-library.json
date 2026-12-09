@@ -1,20 +1,20 @@
 {
-  "name": "ecmwf_datastores_client",
-  "package": "ecmwf-datastores-client",
-  "version": "1.0.0",
-  "title": "مكتبة ecmwf_datastores_client — مكتبة ecmwf للغة APL للغة APL",
-  "description": "مكتبة ecmwf للغة APL. كلمات عربية للغة APL تلف حزمة ecmwf.",
-  "entry": "ecmwf_datastores_client_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ecmwf-datastores-client"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ecmwf_datastores_client"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ecmwf_datastores_client"
+ "name": "ecmwf_datastores_client",
+ "package": "ecmwf-datastores-client",
+ "version": "1.0.0",
+ "title": "مكتبة ecmwf_datastores_client للغة APL",
+ "description": "مكتبة ecmwf للغة APL. كلمات عربية للغة APL تلف حزمة ecmwf.",
+ "entry": "ecmwf_datastores_client_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ecmwf-datastores-client"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ecmwf_datastores_client"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ecmwf_datastores_client"
 }
